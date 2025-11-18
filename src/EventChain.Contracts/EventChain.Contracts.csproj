@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>EventChain.Contracts</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>EventChain</Authors>
+  </PropertyGroup>
+
+</Project>
